@@ -1,13 +1,11 @@
 # Tech Easy Mode website
 
-Static pages used as the privacy policy, terms of service and data deletion URLs for the
-Meta, Google Cloud (YouTube) and TikTok developer apps.
+Static pages served with GitHub Pages at https://muzammilse29.github.io/techeasymode/
 
 - `privacy/` Privacy Policy
 - `terms/` Terms of Service
-- `data-deletion/` Data deletion instructions (Meta "Data deletion instructions URL")
+- `data-deletion/` Data deletion instructions
 
 Plain HTML and CSS: no build step, no cookies, no third-party scripts.
-This repo is private, so GitHub Pages is served from a separate public repo that holds a copy
-of this folder. Edit here first, then copy the changed files across.
+The source copy lives in `site/` in the private content-engine repo.
 When the text changes, update the "Last updated" date on each page.
